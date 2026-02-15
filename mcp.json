@@ -1,0 +1,22 @@
+{
+	"servers": {
+		"mcp-image": {
+			"command": "node",
+			"args": [
+				"F:/workspace/mcp-image/dist/index.js"
+			],
+			"env": {
+				"OPENAI_API_KEY": "todo: set your OpenAI API key here"
+			}
+		},
+		"chrome-devtools": {
+			"command": "npx",
+			"args": ["-y", "chrome-devtools-mcp@latest", "--categoryNavigation=true"]
+		},
+		"agent-hub-admin12": {
+		"type": "http",
+		"url": "http://localhost:12000/mcp"
+		}
+
+	}
+}
